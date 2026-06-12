@@ -1,0 +1,27 @@
+{
+  "cpu_reference": {
+    "num_envs": 64,
+    "horizon": 32,
+    "target_steps": 20000,
+    "purpose": "fast local validation and CI smoke run"
+  },
+  "million_step_gpu": {
+    "num_envs": 2048,
+    "horizon": 64,
+    "target_steps": 1000000,
+    "purpose": "first non-demo self-play training scale"
+  },
+  "ten_million_gpu": {
+    "num_envs": 4096,
+    "horizon": 96,
+    "target_steps": 10000000,
+    "purpose": "serious population ranking and domain randomization ablation"
+  },
+  "hundred_million_gpu_cluster": {
+    "num_envs": 8192,
+    "horizon": 128,
+    "target_steps": 100000000,
+    "purpose": "research-scale autonomous combat training run"
+  },
+  "command_template": "python -m ghostfighter3.cli selfplay --out runs/selfplay --num-envs <N> --horizon <H> --target-steps <STEPS> --ppo-epochs 4 --device cuda"
+}

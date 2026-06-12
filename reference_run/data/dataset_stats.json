@@ -1,0 +1,13 @@
+{
+  "samples": 840,
+  "obs_dim": 141,
+  "action_dim": 29,
+  "action_abs_mean_nm": 1.70283043384552,
+  "action_abs_max_nm": 12.660465240478516,
+  "styles": {
+    "pressure": 210,
+    "counter": 210,
+    "evasive": 210,
+    "bully": 210
+  }
+}

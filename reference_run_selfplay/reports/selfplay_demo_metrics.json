@@ -1,0 +1,13 @@
+{
+  "frames": 31,
+  "steps": 60,
+  "red_role": "striker",
+  "blue_role": "defender",
+  "red_health": 100.0,
+  "blue_health": 78.24609375,
+  "red_hits": 51,
+  "blue_hits": 0,
+  "red_fell": false,
+  "blue_fell": false,
+  "renderer": "VectorizedG1CombatEnv Pillow top-down renderer"
+}

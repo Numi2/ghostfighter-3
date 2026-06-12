@@ -1,0 +1,5 @@
+return,steps,red_health,blue_health,red_fell,blue_fell,red_hits,blue_hits,shield_rejected_fraction_mean,shield_joint_interventions_mean,stress,safety,episode
+-5.9221202406048725,70,72.04015922287057,97.12804332660725,False,False,5,5,0.016256157635467977,0.0,True,True,0
+-5.822337594424064,70,74.13140225904804,99.05833600265657,False,False,2,1,0.015270935960591136,0.0,True,True,1
+-6.068235965535235,70,74.07258285254184,100.0,False,False,0,2,0.03694581280788178,0.0,True,True,2
+-5.949999999999998,70,75.0,100.0,False,False,0,0,0.026108374384236452,0.0,True,True,3

@@ -1,0 +1,26 @@
+{
+  "role": "recovery_specialist",
+  "final_elo": 984.3543254202255,
+  "global_sim_steps": 20480,
+  "config": {
+    "generations": 2,
+    "num_envs": 64,
+    "horizon": 32,
+    "ppo_epochs": 1,
+    "minibatch_size": 2048,
+    "gamma": 0.985,
+    "gae_lambda": 0.92,
+    "clip_ratio": 0.2,
+    "entropy_coef": 0.01,
+    "value_coef": 0.5,
+    "learning_rate": 0.00025,
+    "max_grad_norm": 1.0,
+    "hidden": 64,
+    "seed": 17,
+    "device": "cpu",
+    "target_steps": null,
+    "eval_envs": 16,
+    "eval_steps": 20,
+    "domain_randomization": true
+  }
+}

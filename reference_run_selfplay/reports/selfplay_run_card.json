@@ -1,0 +1,443 @@
+{
+  "project": "GhostFighter 3 Self-Play",
+  "unitree_model": {
+    "model_name": "g1_29dof_rev_1_0",
+    "dof": 29,
+    "mass_kg": 33.341142,
+    "duel_actuators": 58
+  },
+  "selfplay": {
+    "best_policy": "models/selfplay_best.pt",
+    "best_role": "striker",
+    "final_elo": [
+      {
+        "role": "striker",
+        "elo": 1056.7033892424158
+      },
+      {
+        "role": "defender",
+        "elo": 994.1981621200274
+      },
+      {
+        "role": "recovery_specialist",
+        "elo": 984.3543254202255
+      },
+      {
+        "role": "stabilizer",
+        "elo": 982.8623504098662
+      },
+      {
+        "role": "evasive_mover",
+        "elo": 981.8817728074655
+      }
+    ],
+    "rollout_scale": {
+      "backend": "VectorizedG1CombatEnv",
+      "device": "cpu",
+      "num_envs": 64,
+      "horizon": 32,
+      "roles": [
+        "striker",
+        "defender",
+        "stabilizer",
+        "evasive_mover",
+        "recovery_specialist"
+      ],
+      "generations_completed": 2,
+      "policy_updates": 10,
+      "total_vectorized_policy_steps": 20480,
+      "elapsed_seconds": 10.469330549240112,
+      "throughput_steps_per_second": 1956.1900260648933,
+      "domain_randomization": {
+        "enabled": true,
+        "mass_scale": [
+          0.85,
+          1.15
+        ],
+        "inertia_scale": [
+          0.75,
+          1.3
+        ],
+        "static_friction": [
+          0.45,
+          1.45
+        ],
+        "dynamic_friction": [
+          0.35,
+          1.2
+        ],
+        "floor_compliance": [
+          0.0,
+          0.035
+        ],
+        "latency_steps": [
+          0,
+          5
+        ],
+        "actuator_delay_steps": [
+          0,
+          4
+        ],
+        "motor_strength": [
+          0.7,
+          1.2
+        ],
+        "joint_damping_scale": [
+          0.55,
+          1.85
+        ],
+        "imu_noise_std": [
+          0.0,
+          0.045
+        ],
+        "encoder_noise_std": [
+          0.0,
+          0.018
+        ],
+        "contact_restitution": [
+          0.0,
+          0.28
+        ],
+        "battery_voltage_scale": [
+          0.76,
+          1.06
+        ],
+        "thermal_limit_scale": [
+          0.62,
+          1.12
+        ],
+        "terrain_slope_x": [
+          -0.045,
+          0.045
+        ],
+        "terrain_slope_y": [
+          -0.045,
+          0.045
+        ],
+        "terrain_roughness": [
+          0.0,
+          0.045
+        ],
+        "external_push_probability": 0.018,
+        "external_push_force": [
+          0.0,
+          85.0
+        ],
+        "observation_dropout_probability": 0.003,
+        "randomized_terms": [
+          "mass_scale",
+          "inertia_scale",
+          "static_friction",
+          "dynamic_friction",
+          "floor_compliance",
+          "latency_steps",
+          "actuator_delay_steps",
+          "motor_strength",
+          "joint_damping_scale",
+          "imu_noise_std",
+          "encoder_noise_std",
+          "contact_restitution",
+          "battery_voltage_scale",
+          "thermal_limit_scale",
+          "terrain_slope_x",
+          "terrain_slope_y",
+          "terrain_roughness",
+          "external_push_probability",
+          "external_push_force",
+          "observation_dropout_probability"
+        ]
+      }
+    },
+    "population_dir": "models/selfplay_population/final"
+  },
+  "rollout_scale": {
+    "backend": "VectorizedG1CombatEnv",
+    "device": "cpu",
+    "num_envs": 64,
+    "horizon": 32,
+    "roles": [
+      "striker",
+      "defender",
+      "stabilizer",
+      "evasive_mover",
+      "recovery_specialist"
+    ],
+    "generations_completed": 2,
+    "policy_updates": 10,
+    "total_vectorized_policy_steps": 20480,
+    "elapsed_seconds": 10.469330549240112,
+    "throughput_steps_per_second": 1956.1900260648933,
+    "domain_randomization": {
+      "enabled": true,
+      "mass_scale": [
+        0.85,
+        1.15
+      ],
+      "inertia_scale": [
+        0.75,
+        1.3
+      ],
+      "static_friction": [
+        0.45,
+        1.45
+      ],
+      "dynamic_friction": [
+        0.35,
+        1.2
+      ],
+      "floor_compliance": [
+        0.0,
+        0.035
+      ],
+      "latency_steps": [
+        0,
+        5
+      ],
+      "actuator_delay_steps": [
+        0,
+        4
+      ],
+      "motor_strength": [
+        0.7,
+        1.2
+      ],
+      "joint_damping_scale": [
+        0.55,
+        1.85
+      ],
+      "imu_noise_std": [
+        0.0,
+        0.045
+      ],
+      "encoder_noise_std": [
+        0.0,
+        0.018
+      ],
+      "contact_restitution": [
+        0.0,
+        0.28
+      ],
+      "battery_voltage_scale": [
+        0.76,
+        1.06
+      ],
+      "thermal_limit_scale": [
+        0.62,
+        1.12
+      ],
+      "terrain_slope_x": [
+        -0.045,
+        0.045
+      ],
+      "terrain_slope_y": [
+        -0.045,
+        0.045
+      ],
+      "terrain_roughness": [
+        0.0,
+        0.045
+      ],
+      "external_push_probability": 0.018,
+      "external_push_force": [
+        0.0,
+        85.0
+      ],
+      "observation_dropout_probability": 0.003,
+      "randomized_terms": [
+        "mass_scale",
+        "inertia_scale",
+        "static_friction",
+        "dynamic_friction",
+        "floor_compliance",
+        "latency_steps",
+        "actuator_delay_steps",
+        "motor_strength",
+        "joint_damping_scale",
+        "imu_noise_std",
+        "encoder_noise_std",
+        "contact_restitution",
+        "battery_voltage_scale",
+        "thermal_limit_scale",
+        "terrain_slope_x",
+        "terrain_slope_y",
+        "terrain_roughness",
+        "external_push_probability",
+        "external_push_force",
+        "observation_dropout_probability"
+      ]
+    }
+  },
+  "mujoco_validation": {
+    "selfplay_raw": {
+      "episodes": 3,
+      "mean_return": 0.9000000000000007,
+      "red_fall_rate": 0.0,
+      "blue_fall_rate": 0.0,
+      "mean_red_health": 100.0,
+      "mean_blue_health": 100.0,
+      "mean_red_hits": 0.0,
+      "shield_rejected_fraction_mean": 0.0
+    },
+    "selfplay_shield": {
+      "episodes": 3,
+      "mean_return": 0.9829817251678313,
+      "red_fall_rate": 0.0,
+      "blue_fall_rate": 0.0,
+      "mean_red_health": 100.0,
+      "mean_blue_health": 99.4007581331303,
+      "mean_red_hits": 1.3333333333333333,
+      "shield_rejected_fraction_mean": 0.016666666666666663
+    },
+    "selfplay_raw_stress": {
+      "episodes": 3,
+      "mean_return": -4.850941000522291,
+      "red_fall_rate": 0.0,
+      "blue_fall_rate": 0.0,
+      "mean_red_health": 74.70800598792671,
+      "mean_blue_health": 97.91462824415699,
+      "mean_red_hits": 4.0,
+      "shield_rejected_fraction_mean": 0.0
+    },
+    "selfplay_shield_stress": {
+      "episodes": 3,
+      "mean_return": -4.774714975679381,
+      "red_fall_rate": 0.0,
+      "blue_fall_rate": 0.0,
+      "mean_red_health": 74.2594444796271,
+      "mean_blue_health": 97.34864949157212,
+      "mean_red_hits": 4.333333333333333,
+      "shield_rejected_fraction_mean": 0.06130268199233718
+    }
+  },
+  "policy_diversity": {
+    "mean_pairwise_action_l2": 0.1417742572724819,
+    "mean_action_entropy": 16.388258266448975,
+    "pairwise": [
+      {
+        "a": "striker",
+        "b": "defender",
+        "action_l2": 0.2352924644947052,
+        "cosine": -0.9119782447814941
+      },
+      {
+        "a": "striker",
+        "b": "stabilizer",
+        "action_l2": 0.15110310912132263,
+        "cosine": -0.1814788281917572
+      },
+      {
+        "a": "striker",
+        "b": "evasive_mover",
+        "action_l2": 0.17202164232730865,
+        "cosine": 0.1044100970029831
+      },
+      {
+        "a": "striker",
+        "b": "recovery_specialist",
+        "action_l2": 0.14174294471740723,
+        "cosine": 0.41928383708000183
+      },
+      {
+        "a": "defender",
+        "b": "stabilizer",
+        "action_l2": 0.0893087089061737,
+        "cosine": 0.21344301104545593
+      },
+      {
+        "a": "defender",
+        "b": "evasive_mover",
+        "action_l2": 0.145353302359581,
+        "cosine": -0.14594551920890808
+      },
+      {
+        "a": "defender",
+        "b": "recovery_specialist",
+        "action_l2": 0.1546810418367386,
+        "cosine": -0.2851065993309021
+      },
+      {
+        "a": "stabilizer",
+        "b": "evasive_mover",
+        "action_l2": 0.10224319994449615,
+        "cosine": -0.11360122263431549
+      },
+      {
+        "a": "stabilizer",
+        "b": "recovery_specialist",
+        "action_l2": 0.10302860289812088,
+        "cosine": -0.08187801390886307
+      },
+      {
+        "a": "evasive_mover",
+        "b": "recovery_specialist",
+        "action_l2": 0.12296755611896515,
+        "cosine": 0.27195096015930176
+      }
+    ],
+    "role_entropy": {
+      "striker": 22.30263900756836,
+      "defender": 15.053618431091309,
+      "stabilizer": 7.805042743682861,
+      "evasive_mover": 20.273969650268555,
+      "recovery_specialist": 16.50602149963379
+    },
+    "generation": 1
+  },
+  "failure_modes": {
+    "striker": {
+      "fall_rate_as_red_mean": 0.0,
+      "fall_rate_as_blue_mean": 0.0,
+      "mean_hits_as_red": 3.578125,
+      "mean_hits_as_blue": 3.59375,
+      "worst_loss_rate": 0.375
+    },
+    "defender": {
+      "fall_rate_as_red_mean": 0.0,
+      "fall_rate_as_blue_mean": 0.0,
+      "mean_hits_as_red": 0.265625,
+      "mean_hits_as_blue": 0.71875,
+      "worst_loss_rate": 0.78125
+    },
+    "stabilizer": {
+      "fall_rate_as_red_mean": 0.0,
+      "fall_rate_as_blue_mean": 0.0,
+      "mean_hits_as_red": 0.0,
+      "mean_hits_as_blue": 0.0,
+      "worst_loss_rate": 0.71875
+    },
+    "evasive_mover": {
+      "fall_rate_as_red_mean": 0.0,
+      "fall_rate_as_blue_mean": 0.0,
+      "mean_hits_as_red": 0.0,
+      "mean_hits_as_blue": 0.0,
+      "worst_loss_rate": 0.75
+    },
+    "recovery_specialist": {
+      "fall_rate_as_red_mean": 0.0,
+      "fall_rate_as_blue_mean": 0.0,
+      "mean_hits_as_red": 0.0,
+      "mean_hits_as_blue": 0.0,
+      "worst_loss_rate": 0.84375
+    }
+  },
+  "demo": {
+    "frames": 31,
+    "steps": 60,
+    "red_role": "striker",
+    "blue_role": "defender",
+    "red_health": 100.0,
+    "blue_health": 78.24609375,
+    "red_hits": 51,
+    "blue_hits": 0,
+    "red_fell": false,
+    "blue_fell": false,
+    "renderer": "VectorizedG1CombatEnv Pillow top-down renderer"
+  },
+  "isaac_lab_export": {
+    "manifest": "isaac_lab_export/isaac_lab_export_manifest.json",
+    "task_config": "isaac_lab_export/ghostfighter3_isaac_lab_task/g1_duel_env_cfg.py",
+    "isaac_lab_available_here": false
+  },
+  "tests": "19 passed across self-play/vectorized/Isaac and MuJoCo/model/pipeline groups",
+  "boundary": "Simulation and research stack only; hardware deployment still requires platform-specific system identification, HIL validation, independent E-stop, current/thermal calibration, and supervised low-torque dry-runs."
+}

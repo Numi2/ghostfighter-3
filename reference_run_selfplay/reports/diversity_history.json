@@ -1,0 +1,150 @@
+[
+  {
+    "mean_pairwise_action_l2": 0.14115264192223548,
+    "mean_action_entropy": 16.385667419433595,
+    "pairwise": [
+      {
+        "a": "striker",
+        "b": "defender",
+        "action_l2": 0.23372197151184082,
+        "cosine": -0.9129747152328491
+      },
+      {
+        "a": "striker",
+        "b": "stabilizer",
+        "action_l2": 0.15023092925548553,
+        "cosine": -0.1707691252231598
+      },
+      {
+        "a": "striker",
+        "b": "evasive_mover",
+        "action_l2": 0.17064660787582397,
+        "cosine": 0.11444264650344849
+      },
+      {
+        "a": "striker",
+        "b": "recovery_specialist",
+        "action_l2": 0.1408950835466385,
+        "cosine": 0.42392370104789734
+      },
+      {
+        "a": "defender",
+        "b": "stabilizer",
+        "action_l2": 0.08849477022886276,
+        "cosine": 0.19591161608695984
+      },
+      {
+        "a": "defender",
+        "b": "evasive_mover",
+        "action_l2": 0.14468520879745483,
+        "cosine": -0.14653149247169495
+      },
+      {
+        "a": "defender",
+        "b": "recovery_specialist",
+        "action_l2": 0.15429292619228363,
+        "cosine": -0.28532201051712036
+      },
+      {
+        "a": "stabilizer",
+        "b": "evasive_mover",
+        "action_l2": 0.10208704322576523,
+        "cosine": -0.09958425909280777
+      },
+      {
+        "a": "stabilizer",
+        "b": "recovery_specialist",
+        "action_l2": 0.10317528992891312,
+        "cosine": -0.03784611076116562
+      },
+      {
+        "a": "evasive_mover",
+        "b": "recovery_specialist",
+        "action_l2": 0.1232965886592865,
+        "cosine": 0.2719019949436188
+      }
+    ],
+    "role_entropy": {
+      "striker": 22.299970626831055,
+      "defender": 15.051467895507812,
+      "stabilizer": 7.802467346191406,
+      "evasive_mover": 20.27146339416504,
+      "recovery_specialist": 16.502967834472656
+    },
+    "generation": 0
+  },
+  {
+    "mean_pairwise_action_l2": 0.1417742572724819,
+    "mean_action_entropy": 16.388258266448975,
+    "pairwise": [
+      {
+        "a": "striker",
+        "b": "defender",
+        "action_l2": 0.2352924644947052,
+        "cosine": -0.9119782447814941
+      },
+      {
+        "a": "striker",
+        "b": "stabilizer",
+        "action_l2": 0.15110310912132263,
+        "cosine": -0.1814788281917572
+      },
+      {
+        "a": "striker",
+        "b": "evasive_mover",
+        "action_l2": 0.17202164232730865,
+        "cosine": 0.1044100970029831
+      },
+      {
+        "a": "striker",
+        "b": "recovery_specialist",
+        "action_l2": 0.14174294471740723,
+        "cosine": 0.41928383708000183
+      },
+      {
+        "a": "defender",
+        "b": "stabilizer",
+        "action_l2": 0.0893087089061737,
+        "cosine": 0.21344301104545593
+      },
+      {
+        "a": "defender",
+        "b": "evasive_mover",
+        "action_l2": 0.145353302359581,
+        "cosine": -0.14594551920890808
+      },
+      {
+        "a": "defender",
+        "b": "recovery_specialist",
+        "action_l2": 0.1546810418367386,
+        "cosine": -0.2851065993309021
+      },
+      {
+        "a": "stabilizer",
+        "b": "evasive_mover",
+        "action_l2": 0.10224319994449615,
+        "cosine": -0.11360122263431549
+      },
+      {
+        "a": "stabilizer",
+        "b": "recovery_specialist",
+        "action_l2": 0.10302860289812088,
+        "cosine": -0.08187801390886307
+      },
+      {
+        "a": "evasive_mover",
+        "b": "recovery_specialist",
+        "action_l2": 0.12296755611896515,
+        "cosine": 0.27195096015930176
+      }
+    ],
+    "role_entropy": {
+      "striker": 22.30263900756836,
+      "defender": 15.053618431091309,
+      "stabilizer": 7.805042743682861,
+      "evasive_mover": 20.273969650268555,
+      "recovery_specialist": 16.50602149963379
+    },
+    "generation": 1
+  }
+]

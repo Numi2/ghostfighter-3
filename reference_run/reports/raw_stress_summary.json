@@ -1,0 +1,10 @@
+{
+  "episodes": 4,
+  "mean_return": -5.892231741806655,
+  "red_fall_rate": 0.0,
+  "blue_fall_rate": 0.0,
+  "mean_red_health": 75.0,
+  "mean_blue_health": 99.7801732876211,
+  "mean_red_hits": 0.5,
+  "shield_rejected_fraction_mean": 0.0
+}
